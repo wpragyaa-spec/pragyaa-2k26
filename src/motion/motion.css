@@ -399,6 +399,10 @@
    4. Stage camera — subtle mouse parallax (motion/ambient.js)
    Never applied to the sphere (#world) so drag-to-rotate is untouched.
    ------------------------------------------------------------------------- */
+/* set by ambient.js on each element that reads them; non-inherited so a
+   pointer move doesn't restyle their children */
+@property --cam-x { syntax: "<number>"; inherits: false; initial-value: 0; }
+@property --cam-y { syntax: "<number>"; inherits: false; initial-value: 0; }
 #stageBackdrop {
   translate: calc(var(--cam-x, 0) * -16px) calc(var(--cam-y, 0) * -10px);
   scale: 1.04;

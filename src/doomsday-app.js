@@ -1919,7 +1919,9 @@ function createSecButton(item, idx) {
         const ctx = emberCanvas.getContext('2d');
         if (!ctx)
             return;
-        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        // Soft glowing particles don't need Retina sharpness: drawing at 1x instead of
+        // 2x is 4x fewer pixels to clear and blend every frame.
+        const dpr = 1;
         let width = window.innerWidth;
         let height = window.innerHeight;
         function resizeEmber() {
@@ -2060,16 +2062,24 @@ function createSecButton(item, idx) {
         for (let i = 0; i < emberCount; i++) {
             emberParticles.push(new EmberParticle(false, i % 7 === 0));
         }
+        // Embers drift slowly, so 30 fps looks the same as 60 at half the cost.
+        // Skipped entirely while the tab is hidden, a popup/grid covers the stage, or
+        // the canvas is not visible. Each step advances twice to keep the same speed.
+        let emberTick = 0;
         function emberLoop() {
-            if (!document.hidden && !document.body.classList.contains('lit')) {
-                ctx.clearRect(0, 0, width, height);
-                ctx.globalCompositeOperation = 'screen';
-                for (let i = 0; i < emberParticles.length; i++) {
-                    emberParticles[i].update();
-                    emberParticles[i].draw(ctx);
-                }
-            }
             requestAnimationFrame(emberLoop);
+            if (++emberTick % 2)
+                return;
+            const b = document.body.classList;
+            if (document.hidden || b.contains('lit') || b.contains('gridview') || emberCanvas.offsetParent === null)
+                return;
+            ctx.clearRect(0, 0, width, height);
+            ctx.globalCompositeOperation = 'screen';
+            for (let i = 0; i < emberParticles.length; i++) {
+                emberParticles[i].update();
+                emberParticles[i].update();
+                emberParticles[i].draw(ctx);
+            }
         }
         requestAnimationFrame(emberLoop);
     }

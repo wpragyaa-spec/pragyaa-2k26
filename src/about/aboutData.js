@@ -25,7 +25,7 @@ export const VISION = [
 ];
 // Photo beside the vision text. Falls back to a local image if it cannot load.
 export const VISION_IMAGE = 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop';
-export const VISION_IMAGE_FALLBACK = '/sphere/aboutUs.png';
+export const VISION_IMAGE_FALLBACK = '/sphere/aboutUs.webp';
 
 export const VALUES = [
   {

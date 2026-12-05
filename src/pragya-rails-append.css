@@ -613,6 +613,13 @@ body.gridview .hero {
   visibility: hidden;
   transform: translateY(-6vh);
 }
+/* While hidden, pause the hero's looping animations (letter shine, pulsing dots,
+   scroll-cue drop); they otherwise restyle, and the cue's `top` re-lays out, every frame. */
+body.deep .hero *, body.deep .hero *::before, body.deep .hero *::after,
+body.lit .hero *, body.lit .hero *::before, body.lit .hero *::after,
+body.gridview .hero *, body.gridview .hero *::before, body.gridview .hero *::after {
+  animation-play-state: paused;
+}
 
 .hero > * {
   margin: 0;

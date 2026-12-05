@@ -94,38 +94,66 @@
 /* old top light strip */
 .sec.CCButton::before { display: none !important; }
 
-/* the beam replaces the old arrow pseudo-element, which the rails force off */
+/* The beam lives in its own <span class="sec-beam"> (added in createSecButton).
+   The ::after slot stays switched off so the old arrow pseudo-element from
+   pragya-rails-append.css can't come back. */
 .sec.CCBeam::after,
 .rail .sec.CCBeam::after,
 .rail-body .sec.CCBeam::after {
-  content: "" !important;
-  display: block !important;
-  position: absolute !important;
-  inset: -1px !important;
-  width: auto !important;
-  height: auto !important;
-  padding: 1.5px !important;
-  border-radius: inherit !important;
-  z-index: 6 !important;
-  clip-path: none !important;
-  box-shadow: none !important;
-  filter: none !important;
-  transform: none !important;
-  transition: none !important;
-  pointer-events: none !important;
-  background: conic-gradient(from var(--cc-beam-angle),
-    transparent 0 68%, var(--cc-accent) 84%, var(--cc-accent-2) 90%, transparent 94%) !important;
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0) !important;
-  -webkit-mask-composite: xor !important;
-  mask-composite: exclude !important;
-  opacity: var(--cc-intensity) !important;
-  animation: ccBeam calc(4s / var(--cc-speed)) linear infinite !important;
-  /* stagger the ten beams so they don't orbit in lock-step */
-  animation-delay: calc(var(--o, 0) * -0.4s) !important;
+  content: none !important;
+  display: none !important;
 }
-.sec.CCBeam:hover::after,
-.sec.CCBeam:focus-visible::after {
-  animation-duration: calc(2.2s / var(--cc-speed)) !important;
+
+/* Ring: a 1.5px band around the pill, cut out with a static mask. */
+.sec.CCBeam > .sec-beam {
+  position: absolute;
+  inset: -1px;
+  padding: 1.5px;
+  border-radius: inherit;
+  z-index: 6;
+  overflow: hidden;
+  pointer-events: none;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: var(--cc-intensity);
+}
+/* Rotating a conic gradient about its centre looks the same as animating its
+   `from` angle, but a transform runs on the compositor with no repaint.
+   (Animating --cc-beam-angle repainted all twenty buttons, and the page layer
+   under them, on every frame: the main cause of the homepage lag.)
+   A square 150% of the pill's width covers the whole ring at every angle; it is
+   centred with left/top/margin (margin % is of the width), not `translate`:
+   Chrome won't run a transform animation on the compositor when the element
+   also has `translate` set. */
+.sec.CCBeam > .sec-beam > .sec-beam-spin {
+  position: absolute;
+  left: -25%;
+  top: 50%;
+  width: 150%;
+  aspect-ratio: 1;
+  margin-top: -75%;
+  background: conic-gradient(transparent 0 68%, var(--cc-accent) 84%, var(--cc-accent-2) 90%, transparent 94%);
+  animation: ccBeamSpin calc(4s / var(--cc-speed)) linear infinite;
+  /* stagger the ten beams so they don't orbit in lock-step */
+  animation-delay: calc(var(--o, 0) * -0.4s);
+}
+.sec.CCBeam:hover > .sec-beam > .sec-beam-spin,
+.sec.CCBeam:focus-visible > .sec-beam > .sec-beam-spin {
+  animation-duration: calc(2.2s / var(--cc-speed));
+}
+@keyframes ccBeamSpin { to { transform: rotate(360deg); } }
+/* The grid overlay only fades to opacity 0 when closed; don't keep its ten
+   beams spinning (on the main thread, since they have no visible effect). */
+body:not(.gridview) #grid .sec.CCBeam > .sec-beam > .sec-beam-spin {
+  animation-play-state: paused;
+}
+/* Same on phones for the rails, which are hidden until the menu opens
+   (body.navopen, pragya-rails-append.css). */
+@media (max-width: 900px) {
+  body:not(.navopen) .rails-m .sec.CCBeam > .sec-beam > .sec-beam-spin {
+    animation-play-state: paused;
+  }
 }
 
 /* face: dark, with a faint metallic sheen and emerald under-light */
@@ -321,13 +349,10 @@
 }
 
 /* ── reduced motion: static gradient border (from the Coyote Lab CSS) ───── */
+/* (In practice the beam has shown frozen at its start angle here: the silver theme
+   below overrode the old ::after gradient with !important. Kept that way.) */
 @media (prefers-reduced-motion: reduce) {
-  .sec.CCBeam::after,
-  .rail .sec.CCBeam::after,
-  .rail-body .sec.CCBeam::after {
-    animation: none !important;
-    background: linear-gradient(var(--cc-accent), var(--cc-accent-2)) !important;
-  }
+  .sec.CCBeam > .sec-beam > .sec-beam-spin { animation: none; }
 }
 
 /* ==========================================
@@ -411,17 +436,14 @@
 }
 
 /* Animated silver border beam */
-.sec.CCBeam::after,
-.rail .sec.CCBeam::after,
-.rail-body .sec.CCBeam::after {
+.sec.CCBeam > .sec-beam { opacity: 0.65; }
+.sec.CCBeam > .sec-beam > .sec-beam-spin {
   background: conic-gradient(
-    from var(--cc-beam-angle),
     transparent 0 68%,
     #ffffff 84%,
     #aeb8c5 90%,
     transparent 94%
-  ) !important;
-  opacity: 0.65 !important;
+  );
 }
 
 /* Desktop arrow glass buttons */

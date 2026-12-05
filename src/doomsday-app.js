@@ -44,7 +44,7 @@ export const ITEMS = [
         subtitle: "ABOUT THE FESTIVAL",
         desc: "PRAGYAA 2027 is the national technical festival of SGGS IE&T, Nanded: three days of competitions, workshops, talks and fun where students code, build and create together.",
         id: "hf_20260922_194350_5546ea3d-6336-42c7-a59f-06165c5802be",
-        img: "/sphere/aboutUs.png",
+        img: "/sphere/aboutUs.webp",
         threat: "40+ YEARS",
         tip: "The mission behind Pragya",
         blurb: "Our mission, vision and values.",
@@ -61,7 +61,7 @@ export const ITEMS = [
         subtitle: "TECHNICAL COMPETITIONS",
         desc: "Competitions in robotics, coding, drones and more, with big cash prizes. Pick an event to see the details and register.",
         id: "hf_20260922_194349_b4533691-cb49-41d4-b56c-51f0fdcbe250",
-        img: "/sphere/events.png",
+        img: "/sphere/events.webp",
         threat: "COMPETITIONS",
         tip: "Compete. Create. Conquer.",
         blurb: "Flagship, departmental and creative events. Rulebook inside.",
@@ -79,7 +79,7 @@ export const ITEMS = [
         subtitle: "ORGANISING TEAM",
         desc: "The students and faculty who organise PRAGYAA 2027: the coordinators, the technical team and the hospitality team.",
         id: "hf_20260922_194349_e588abd3-1bfa-4918-894f-05632cc51ccc",
-        img: "/sphere/team.png",
+        img: "/sphere/team.webp",
         threat: "CONTACT US",
         tip: "The council behind the chaos",
         blurb: "Secretaries, coordinators and the web committee.",
@@ -96,7 +96,7 @@ export const ITEMS = [
         subtitle: "3-DAY SCHEDULE",
         desc: "Three days of competitions, hackathons, guest talks and finals. See what happens on each day.",
         id: "hf_20260922_194350_28d92c80-de66-41cb-911e-b3b44aebe1f5",
-        img: "/sphere/schedule.png",
+        img: "/sphere/schedule.webp",
         threat: "3 DAYS",
         tip: "Three days. One timeline.",
         blurb: "Day-by-day timings so you never miss a moment.",
@@ -113,7 +113,7 @@ export const ITEMS = [
         subtitle: "PHOTOS & VIDEOS",
         desc: "Photos and videos from past editions of PRAGYA.",
         id: "hf_20260922_194349_04e89718-4214-4aff-bac5-490462bbfe2f",
-        img: "/sphere/gallery.png",
+        img: "/sphere/gallery.webp",
         threat: "PAST EDITIONS",
         tip: "Movements that define innovation",
         blurb: "Frames from past editions.",
@@ -130,7 +130,7 @@ export const ITEMS = [
         subtitle: "STARTUPS & ENTREPRENEURSHIP",
         desc: "Everything for student startups: pitch your idea to investors, learn from founders and find internships.",
         id: "hf_20260922_194417_2c031e22-2fad-4c81-a544-83cd6bba1c33",
-        img: "/sphere/eventure.png",
+        img: "/sphere/eventure.webp",
         threat: "FOR STARTUPS",
         tip: "Pitch. Fund. Disrupt.",
         blurb: "Startup Expo, Lightning Pitch and the IPL Auction.",
@@ -147,7 +147,7 @@ export const ITEMS = [
         subtitle: "HELP & GUIDELINES",
         desc: "Answers to common questions about registration, eligibility, stay and rules.",
         id: "hf_20260922_194349_a39c3226-7848-4b15-b840-98ad8aec467b",
-        img: "/sphere/faq.png",
+        img: "/sphere/faq.webp",
         threat: "HELP",
         tip: "Questions answered",
         blurb: "Accommodation, registration and common queries.",
@@ -164,7 +164,7 @@ export const ITEMS = [
         subtitle: "OUR SPONSORS",
         desc: "The companies and partners who support PRAGYAA 2027.",
         id: "hf_20260922_194417_555e4d90-f35f-4a1a-8c75-def1e8b71988",
-        img: "/sphere/sponsor.png",
+        img: "/sphere/sponsor.webp",
         threat: "PARTNERS",
         tip: "Powered by visionaries",
         blurb: "Meet the five partners behind Pragya.",
@@ -181,7 +181,7 @@ export const ITEMS = [
         subtitle: "GUEST SPEAKERS",
         desc: "Scientists, engineers and industry experts who will give talks at PRAGYAA 2027.",
         id: "hf_20260922_194417_e525a243-03c8-454b-83b4-60f541baf70a",
-        img: "/sphere/guests.png",
+        img: "/sphere/guests.webp",
         threat: "TALKS",
         tip: "Voices from beyond",
         blurb: "Speakers and special guests of Pragya 2027.",
@@ -198,7 +198,7 @@ export const ITEMS = [
         subtitle: "MAIN EVENTS",
         desc: "The three biggest events of PRAGYAA 2027: Inno Verse, Vision Edge and the AI Bootcamp. They test your ideas, creativity and technical skills.",
         id: "flagship-events",
-        img: "/sphere/flagship.png",
+        img: "/sphere/flagship.webp",
         threat: "3 EVENTS",
         tip: "The main event. The ultimate challenge.",
         blurb: "Inno Verse, Vision Edge and AI Bootcamp.",
@@ -220,7 +220,7 @@ export const ITEMS = [
         subtitle: "DEPARTMENT EVENTS",
         desc: "Each department runs its own competitions and technical challenges. Pick one to see the details.",
         id: "departmental-events",
-        img: "/sphere/departmentalevents.png",
+        img: "/sphere/departmentalevents.webp",
         threat: "17 EVENTS",
         tip: "Seventeen events. Every department.",
         blurb: "Explore competitions organized by the different departments.",
@@ -233,7 +233,7 @@ export const ITEMS = [
         subtitle: "FUN & CREATIVE EVENTS",
         desc: "Events for everyone: a coding challenge, a campus treasure hunt, a chess tournament and the PRAGYAA Movie Night.",
         id: "creative-events",
-        img: "/sphere/creativeEvent.png",
+        img: "/sphere/creativeEvent.webp",
         threat: "4 EVENTS",
         tip: "Think differently. Create boldly.",
         blurb: "HACKIT, FarOath 6.0, CheckMate and the PRAGYAA Movie Night.",
@@ -246,8 +246,8 @@ export const ITEMS = [
         subtitle: "STARTUP EXHIBITION",
         desc: "See student startups and their products, meet the founders and connect with them.",
         id: "startup-expo",
-        // no own card image yet: use the eVenture artwork (replace with /sphere/<file>.png when ready)
-        img: "/sphere/eventure.png",
+        // no own card image yet: use the eVenture artwork (replace with /sphere/<file>.webp when ready)
+        img: "/sphere/eventure.webp",
         threat: "EXHIBITION",
         tip: "Ideas become ventures here.",
         blurb: "Discover startups, products, founders and emerging innovations.",
@@ -260,7 +260,7 @@ export const ITEMS = [
         subtitle: "STARTUP PITCH CONTEST",
         desc: "Pitch your startup idea in a short presentation and impress the judges.",
         id: "lightning-pitch",
-        img: "/sphere/lightningPitch.png",
+        img: "/sphere/lightningPitch.webp",
         threat: "PITCH CONTEST",
         tip: "One idea. One pitch. Make it count.",
         blurb: "Present your idea, impress the panel and stand out.",
@@ -273,8 +273,8 @@ export const ITEMS = [
         subtitle: "CRICKET AUCTION GAME",
         desc: "A cricket strategy game: bid for players with a fixed budget and build the best possible IPL team.",
         id: "ipl-auction",
-        // no own card image yet: use the eVenture artwork (replace with /sphere/<file>.png when ready)
-        img: "/sphere/eventure.png",
+        // no own card image yet: use the eVenture artwork (replace with /sphere/<file>.webp when ready)
+        img: "/sphere/eventure.webp",
         threat: "TEAM GAME",
         tip: "Bid smart. Build your team. Own the auction.",
         blurb: "Strategy, cricket knowledge, bidding wars and team building.",
@@ -670,7 +670,8 @@ function createSecButton(item, idx) {
         <span class="sec-desc">${desc}</span>
         <span class="sec-arrow" aria-hidden="true"></span>
         <span class="mask"></span>
-      </span>`;
+      </span>
+      <span class="sec-beam" aria-hidden="true"><span class="sec-beam-spin"></span></span>`;
 
     btn.addEventListener('pointerenter', (e) => {
         if (e.pointerType === 'mouse')
@@ -948,6 +949,10 @@ function createSecButton(item, idx) {
     let parallaxTicking = false;
     let targetPx = 0;
     let targetPy = 0;
+    // --px/--py are set on the elements that read them, not on #stage: a custom property
+    // on #stage is inherited by the whole sphere, so every mouse move restyled every card.
+    // They are registered non-inherited in doomsday.css for the same reason (#world).
+    const parallaxEls = [doomHandEl, doomHandFrontEl, worldEl, wristHudEl].filter(Boolean);
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)');
     if (!prefersReduced.matches) {
         window.addEventListener('pointermove', (e) => {
@@ -960,10 +965,12 @@ function createSecButton(item, idx) {
             if (!parallaxTicking) {
                 parallaxTicking = true;
                 requestAnimationFrame(() => {
-                    if (stageEl) {
-                        stageEl.style.setProperty('--px', `${targetPx.toFixed(2)}px`);
-                        stageEl.style.setProperty('--py', `${targetPy.toFixed(2)}px`);
-                    }
+                    const px = `${targetPx.toFixed(2)}px`;
+                    const py = `${targetPy.toFixed(2)}px`;
+                    parallaxEls.forEach((el) => {
+                        el.style.setProperty('--px', px);
+                        el.style.setProperty('--py', py);
+                    });
                     parallaxTicking = false;
                 });
             }
@@ -1096,9 +1103,17 @@ function createSecButton(item, idx) {
             }
         });
     }
+    const compactNavMQ = window.matchMedia('(max-width: 900px)');
     function isCompactNav() {
-        return window.matchMedia('(max-width: 900px)').matches;
+        return compactNavMQ.matches;
     }
+    // The stage never scrolls: snap any scroll (focus, anchor, keyboard) back to the top.
+    // Checked on 'scroll' rather than in renderFrame, where reading scrollY forced a
+    // style + layout pass on every frame.
+    window.addEventListener('scroll', () => {
+        if (window.scrollY !== 0)
+            window.scrollTo(0, 0);
+    }, { passive: true });
     function renderFrame() {
         const isLit = document.body.classList.contains('lit');
         if (!isDragging && !isLit) {
@@ -1124,8 +1139,6 @@ function createSecButton(item, idx) {
         const compactNav = isCompactNav();
         if (stageIdx > maxStage())
             stageIdx = maxStage();
-        if (window.scrollY !== 0)
-            window.scrollTo(0, 0);
         stageP += ((stageIdx >= 1 ? 1 : 0) - stageP) * 0.18;
         if (Math.abs(stageP - (stageIdx >= 1 ? 1 : 0)) < 0.002)
             stageP = stageIdx >= 1 ? 1 : 0;

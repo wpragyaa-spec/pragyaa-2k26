@@ -20,7 +20,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 body::before {
-  /* starfield (public/stars.png), same as the other pages */
+  /* starfield (public/stars.webp), same as the other pages */
   content: "";
   position: fixed;
   inset: 0;
@@ -28,7 +28,7 @@ body::before {
   background:
     radial-gradient(ellipse 60% 45% at 50% 30%, rgba(0, 255, 136, .08), transparent 70%),
     linear-gradient(180deg, rgba(2, 5, 4, .15), rgba(2, 5, 4, .45)),
-    url('/stars.png') center / cover no-repeat,
+    url('/stars.webp') center / cover no-repeat,
     #020504;
 }
 ::selection { background: var(--neon); color: #000; }

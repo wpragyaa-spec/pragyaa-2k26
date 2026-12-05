@@ -57,14 +57,22 @@ export function initMagnetic() {
 }
 
 /* ---------- Mouse-driven stage camera ---------- */
-// Writes --cam-x / --cam-y (-1..1) on #stage; CSS turns them into subtle
-// parallax on the backdrop and the Doom hand layers (never the sphere).
+// Writes --cam-x / --cam-y (-1..1) on the backdrop and the Doom hand layers;
+// CSS turns them into subtle parallax there (never the sphere). Written on
+// those elements rather than #stage, whose whole subtree (every sphere card)
+// would otherwise be restyled on each pointer frame.
 export function initStageCamera() {
-  const stage = document.getElementById('stage');
-  if (!stage) return () => {};
+  const els = ['stageBackdrop', 'doomHand', 'doomHandFront']
+    .map((id) => document.getElementById(id))
+    .filter(Boolean);
+  if (!els.length) return () => {};
   return trackPointer((x, y) => {
-    stage.style.setProperty('--cam-x', x.toFixed(4));
-    stage.style.setProperty('--cam-y', y.toFixed(4));
+    const cx = x.toFixed(4);
+    const cy = y.toFixed(4);
+    els.forEach((el) => {
+      el.style.setProperty('--cam-x', cx);
+      el.style.setProperty('--cam-y', cy);
+    });
   }, { ease: 0.06 });
 }
 

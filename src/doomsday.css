@@ -3091,6 +3091,11 @@ body.lit #lit {
   border: 1px solid rgba(138, 153, 168, 0.15);
 }
 
+/* Mouse parallax offsets, written by doomsday-app.js on each element that uses them.
+   Non-inherited so a pointer move restyles only #world, not every sphere card in it. */
+@property --px { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --py { syntax: "<length>"; inherits: false; initial-value: 0px; }
+
 /* Individual CSS translate and scale for #world to compose with 3D transform */
 #world {
   translate: calc(var(--world-x, 0px) + var(--px, 0px)) calc(var(--world-y, 0px) + var(--py, 0px));

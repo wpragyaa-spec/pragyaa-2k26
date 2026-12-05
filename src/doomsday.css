@@ -146,8 +146,9 @@ body.gridview #stage {
   background: radial-gradient(ellipse 70% 55% at 50% 50%, rgba(210, 218, 226, 0.05) 0%, rgba(138, 153, 168, 0.04) 45%, transparent 75%),
               radial-gradient(circle at 30% 30%, rgba(244, 247, 250, 0.04) 0%, transparent 48%),
               radial-gradient(circle at 70% 70%, rgba(0, 255, 136, 0.05) 0%, transparent 45%);
-  mix-blend-mode: screen;
-  filter: blur(48px);
+  /* No blur()/mix-blend-mode: the gradients are already soft (4-5% alpha), and
+     re-blurring a 150%-of-screen layer every frame was the main cause of homepage
+     lag (25 -> 60 fps on the hero when removed). The drift is a cheap transform. */
   animation: auroraDrift 22s ease-in-out infinite alternate;
   will-change: transform;
 }
@@ -3064,9 +3065,9 @@ body.lit #lit {
   position: absolute;
   border-radius: 50%;
   pointer-events: none;
-  background: radial-gradient(ellipse at center, rgba(244, 247, 250, 0.12) 0%, rgba(138, 153, 168, 0.10) 35%, rgba(0, 255, 136, 0.08) 60%, transparent 78%);
-  mix-blend-mode: screen;
-  filter: blur(20px);
+  /* soft radial gradient only: the old blur(20px) + screen blend re-rendered every
+     frame of the breathing animation for almost no visible difference */
+  background: radial-gradient(ellipse at center, rgba(244, 247, 250, 0.10) 0%, rgba(138, 153, 168, 0.08) 30%, rgba(0, 255, 136, 0.06) 55%, transparent 75%);
   transform: translate(-50%, -50%);
   animation: dhGlowBreathe 7s ease-in-out infinite alternate;
   z-index: 2;
@@ -3318,4 +3319,11 @@ body::-webkit-scrollbar {
   height: 0 !important;
   display: none !important;              /* Chrome, Edge, Safari, Opera */
   background: transparent !important;
+}
+/* The section popup's pulsing dots keep animating while the popup is closed and
+   invisible: pause them until it opens. */
+body:not(.lit) #lit *,
+body:not(.lit) #lit *::before,
+body:not(.lit) #lit *::after {
+  animation-play-state: paused !important;
 }

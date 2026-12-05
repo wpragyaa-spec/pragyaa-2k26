@@ -70,10 +70,15 @@ export function slugForName(name) {
   return NAME_TO_SLUG.get(String(name).trim().toLowerCase()) || null;
 }
 
-/** URL of the dedicated registration page for an event slug. */
+// Every "Register now" button on the site opens this one Google Form (in a new tab).
+// The event is chosen inside the form, so the slug is no longer part of the link.
+export const REGISTRATION_FORM_URL =
+  'https://docs.google.com/forms/d/e/1FAIpQLSck7s_4Q50Ze3c_K0K_Z_t3DaP566R-qG9ddFTQczaso-pi-Q/viewform';
+
+/** URL that every registration button opens. */
+// eslint-disable-next-line no-unused-vars
 export function registrationUrl(slug) {
-  const base = import.meta.env.BASE_URL || '/';
-  return `${base}register.html?event=${encodeURIComponent(slug)}`;
+  return REGISTRATION_FORM_URL;
 }
 
 export const REGISTER_LABEL = 'REGISTER NOW';

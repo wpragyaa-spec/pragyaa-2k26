@@ -360,19 +360,15 @@
     padding: 0;
     background: none;
   }
-  /* category tabs: one row that scrolls sideways */
+  /* category tabs: wrap onto a second line so every tab stays fully visible
+     (a sideways-scrolling row cut the last tab off at the screen edge) */
   .ev-jump {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    margin: 0 -16px;
-    padding: 2px 16px;
-    scrollbar-width: none;
+    flex-wrap: wrap;
+    gap: 8px;
   }
   .ev-jump::-webkit-scrollbar { display: none; }
   .ev-jump a { flex: none; min-height: 44px; }
   .ev-search input { min-height: 44px; }
-  /* phone numbers: bigger tap area without changing the layout */
-  .ev-contacts a { display: inline-block; padding: 8px 0 8px 12px; margin: -8px 0; }
   .ev-search {
     /* stacked toolbar: the 260px flex-basis would otherwise become its height */
     flex: none;
@@ -401,4 +397,9 @@
 /* cards are jump targets (eventure.html#ipl-auction): keep them clear of the top edge */
 .ev-card {
   scroll-margin-top: 24px;
+}
+
+/* phone numbers: bigger tap area on phones and tablets, without changing the layout */
+@media (max-width: 1024px) {
+  .ev-contacts a { display: inline-block; padding: 8px 0 8px 12px; margin: -8px 0; }
 }

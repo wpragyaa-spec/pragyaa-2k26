@@ -2295,3 +2295,26 @@ body.revealed .bio.chrome {
     bottom: calc(14px + var(--safe-bottom, 0px) + 84px + 26px);
   }
 }
+
+/* Phones/tablets, hand + sphere screen: the gauntlet image ends above the bottom
+   of the screen, and the backdrop under it showed a different picture (a visible
+   band behind "Swipe up for sections"). Fade the gauntlet's lower edge into the
+   dark background and keep the backdrop under it plain dark. */
+@media (max-width: 900px) {
+  body.deep #stage .stage-backdrop {
+    background: #030504 !important;
+  }
+  body.deep #stage .stage-scanlines,
+  body.deep #stage .stage-grain,
+  body.deep #stage .aurora-glow { display: none; }
+  #doomHandFront::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 24%;
+    pointer-events: none;
+    background: linear-gradient(180deg, rgba(3, 5, 4, 0) 0%, rgba(3, 5, 4, 0.85) 70%, #030504 100%);
+  }
+}

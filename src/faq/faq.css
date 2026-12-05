@@ -229,3 +229,8 @@
   .fq-q svg,
   .fq-item { transition: none; }
 }
+
+/* tablets: same bigger tap area for the in-answer links as on phones */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .fq-link { display: inline-block; padding: 10px 0; }
+}

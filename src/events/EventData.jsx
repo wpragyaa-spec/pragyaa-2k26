@@ -670,6 +670,32 @@ const eventData = {
         coordinators: [],
         registerLink: "/home"
       },
+      {
+        id: "HackIT CodeClash",
+        title: "CodeClash 3.0",
+        tagline: "HackIT Club",
+        description:
+          "A competitive coding contest where participants solve algorithmic and problem-solving challenges within a fixed time limit.",
+        venue: "",
+        icon: "Trophy",
+        prizePool: 10000,
+        entryFee: 100,
+        coordinators: [],
+        registerLink: "/home"
+      },
+      {
+        id: "HackIT Patch Wars",
+        title: "Patch Wars",
+        tagline: "HackIT Club",
+        description:
+          "A bug-fixing and vulnerability-patching challenge where participants find and fix flaws in provided code under time pressure.",
+        venue: "",
+        icon: "Trophy",
+        prizePool: 10000,
+        entryFee: 100,
+        coordinators: [],
+        registerLink: "/home"
+      },
     ],
   },
 };

@@ -238,7 +238,7 @@ export const ITEMS = [
         tip: "Think differently. Create boldly.",
         blurb: "HACKIT, FarOath 6.0, CheckMate and the PRAGYAA Movie Night.",
         chips: ["CODING", "TREASURE HUNT", "CHESS"],
-        subs: pickEvents('creative', ['HACKIT', 'FarOath6.0', 'CheckMate', 'PRAGYAA Movie Night']).map((ev) => eventToSiteSub(ev, 'CREATIVE'))
+        subs: pickEvents('creative', ['HackIT CodeClash', 'HackIT Patch Wars', 'FarOath6.0', 'CheckMate', 'PRAGYAA Movie Night']).map((ev) => eventToSiteSub(ev, 'CREATIVE'))
     },
     {
         code: "SEC-14",

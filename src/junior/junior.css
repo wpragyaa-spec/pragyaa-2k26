@@ -323,6 +323,30 @@ body::before {
 .js-event h3 { margin: 0; font: 700 clamp(16px, 1.4vw, 19px)/1.3 'Orbitron', sans-serif; letter-spacing: .02em; }
 .js-event-meta { margin: 0; font: 600 11.5px/1.4 'JetBrains Mono', monospace; letter-spacing: .08em; color: var(--neon); }
 .js-event-details { margin: 0; font: 400 13.5px/1.6 'JetBrains Mono', monospace; color: #aab6c2; }
+/* same look as the Register now button on the Events page (events.css .ev-register) */
+.js-register {
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: auto;
+  min-height: 44px;
+  padding: 0 28px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #04110b;
+  font: 700 13px/1 'JetBrains Mono', monospace;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  box-shadow: 0 0 14px rgba(255, 255, 255, .22);
+  transition: background .2s ease, box-shadow .2s ease, transform .12s ease;
+}
+.js-register svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.js-register:hover,
+.js-register:focus-visible { background: var(--neon); color: #021a0e; box-shadow: 0 0 20px rgba(0, 255, 136, .5); outline: none; }
+.js-register:active { transform: scale(.97); }
 
 .js-footer {
   padding: 40px 16px 44px;

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { TYPED_LINES, PHOTOS, EVENTS } from './juniorData';
+import { REGISTRATION_FORM_URL } from '../registration/eventMap';
 import {
   PaperPlane, RocketRider, RainbowClouds, KidFace, Atom, Flask, Bulb, Gear, Sparkle, EVENT_ICONS,
 } from './Doodles';
@@ -155,6 +156,10 @@ export default function JuniorPage() {
                   <h3>{ev.name}</h3>
                   <p className="js-event-meta">{ev.when} · {ev.where}</p>
                   <p className="js-event-details">{ev.details}</p>
+                  <a className="js-register" href={REGISTRATION_FORM_URL} target="_blank" rel="noopener noreferrer">
+                    Register now
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" /></svg>
+                  </a>
                 </article>
               );
             })}

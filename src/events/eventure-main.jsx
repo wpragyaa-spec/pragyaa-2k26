@@ -8,7 +8,7 @@ import { EVENTURE_CATEGORIES } from './eventUtils';
 createRoot(document.getElementById('events-root')).render(
   <EventPage
     title="eVenture"
-    subtitle="The entrepreneurship track of PRAGYAA 2027: showcase your startup, pitch your idea to investors and play the IPL Auction."
+    subtitle="The entrepreneurship track of PRAGYAA 2027: showcase your startup, pitch your idea to the judges, play the IPL Auction and hear from founders on the Entrepreneurial Podcast."
     categories={EVENTURE_CATEGORIES}
   />,
 );

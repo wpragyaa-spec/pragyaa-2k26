@@ -278,6 +278,11 @@ body::before {
   margin-top: clamp(26px, 4vh, 40px);
   text-align: left;
 }
+/* a single event: one centred card instead of the left third of the grid */
+.js-event-grid:has(> .js-event:only-child) {
+  grid-template-columns: minmax(0, 560px);
+  justify-content: center;
+}
 .js-event {
   position: relative;
   display: flex;

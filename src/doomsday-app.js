@@ -26,12 +26,12 @@ export const ITEMS = [
         code: "SEC-01",
         title: "Junior Scientist",
         subtitle: "SCHOOL SCIENCE EXPO",
-        desc: "A science and robotics expo for school students. Students from across the country show their science models, robots and gliders, and the best projects win prizes.",
+        desc: "A science and innovation activity for school students up to Class 10: experiments, models and hands-on activities. Free entry, with prizes for the best projects.",
         id: "hf_20260922_194349_26ffdbfd-ac5e-49e9-a07d-c06d3f7cb4cb",
         threat: "FOR SCHOOL STUDENTS",
         tip: "Where young minds ignite",
         blurb: "Highlights, past memories and everything for the junior innovators.",
-        chips: ["EXPO", "ROBOTICS", "AVIONICS"],
+        chips: ["SCIENCE", "EXPERIMENTS", "MODELS"],
         subs: [
             { name: "Quantum Sparks Exhibition", tag: "EXPO", timeOrSpecs: "DAY 1   10:00 AM - 4:00 PM   MAIN HALL", details: "Middle and high school students present working science models on renewable energy, automation and physics. Judged by experienced researchers.", actionText: "REGISTER" },
             { name: "Robo-Junior Arena", tag: "ROBOTICS", timeOrSpecs: "DAY 2   11:30 AM - 3:00 PM   HALL B", details: "Line-follower and obstacle-avoiding robots built by students under 16.", actionText: "REGISTER" },
@@ -59,13 +59,13 @@ export const ITEMS = [
         code: "SEC-03",
         title: "Events",
         subtitle: "TECHNICAL COMPETITIONS",
-        desc: "Competitions in robotics, coding, drones and more, with big cash prizes. Pick an event to see the details and register.",
+        desc: "Departmental competitions, project and poster showcases, coding, esports, quizzes and more, with cash prizes. Pick an event to see the details and register.",
         id: "hf_20260922_194349_b4533691-cb49-41d4-b56c-51f0fdcbe250",
         img: "/sphere/events.webp",
         threat: "COMPETITIONS",
         tip: "Compete. Create. Conquer.",
         blurb: "Flagship, departmental and creative events. Rulebook inside.",
-        chips: ["ROBOTICS", "CODING", "DRONES"],
+        chips: ["DEPARTMENTAL", "CODING", "ESPORTS"],
         subs: [
             { name: "RoboWars (60 kg)", tag: "ROBOTICS", timeOrSpecs: "60 KG ROBOTS   SAFE ARENA   PRIZE: ₹75,000", details: "Build a 60 kg fighting robot and battle other robots inside a safe, enclosed arena.", actionText: "REGISTER" },
             { name: "36-Hour Hackathon", tag: "CODING", timeOrSpecs: "36 HOURS NON-STOP   PRIZE: ₹1,00,000", details: "Work in a team for 36 hours to build a working solution to a real problem in AI, security or disaster management.", actionText: "REGISTER" },
@@ -128,13 +128,13 @@ export const ITEMS = [
         code: "SEC-07",
         title: "eVenture",
         subtitle: "STARTUPS & ENTREPRENEURSHIP",
-        desc: "Everything for student startups: pitch your idea to investors, learn from founders and find internships.",
+        desc: "Everything for student startups: show your startup at the Startup Expo, pitch in the Lightning Pitch, bid in the IPL Auction and hear founders on the Entrepreneurial Podcast.",
         id: "hf_20260922_194417_2c031e22-2fad-4c81-a544-83cd6bba1c33",
         img: "/sphere/eventure.webp",
         threat: "FOR STARTUPS",
         tip: "Pitch. Fund. Disrupt.",
-        blurb: "Startup Expo, Lightning Pitch and the IPL Auction.",
-        chips: ["PITCH", "TALKS", "JOBS"],
+        blurb: "Startup Expo, Lightning Pitch, IPL Auction and the Entrepreneurial Podcast.",
+        chips: ["EXPO", "PITCH", "AUCTION"],
         subs: [
             { name: "Elevator Pitch Arena", tag: "PITCH", timeOrSpecs: "3-MINUTE PITCH   INVESTOR PANEL   ₹25L SEED FUND", details: "Pitch your startup in 3 minutes to a panel of investors.", actionText: "REGISTER" },
             { name: "Founder Masterclass", tag: "TALK", timeOrSpecs: "LEARN FROM STARTUP FOUNDERS", details: "Open talks with successful founders about building a product, finding customers and handling setbacks.", actionText: "RESERVE SEAT" },
@@ -196,23 +196,14 @@ export const ITEMS = [
         code: "SEC-11",
         title: "Flagship Events",
         subtitle: "MAIN EVENTS",
-        desc: "The three biggest events of PRAGYAA 2027: Inno Verse, Vision Edge and the AI Bootcamp. They test your ideas, creativity and technical skills.",
+        desc: "The biggest events of PRAGYAA 2027: the TechDoom Expo project exhibition and the Apocalypse Vision poster presentation. They test your ideas, creativity and technical skills.",
         id: "flagship-events",
         img: "/sphere/flagship.webp",
-        threat: "3 EVENTS",
+        threat: "2 EVENTS",
         tip: "The main event. The ultimate challenge.",
-        blurb: "Inno Verse, Vision Edge and AI Bootcamp.",
-        chips: ["INNOVATION", "VISION", "ARTIFICIAL INTELLIGENCE"],
-        subs: [...pickEvents('creative', ['Inno Verse', 'Vision Edge']).map((ev) => eventToSiteSub(ev, 'FLAGSHIP')),
-            // not in EventData.jsx yet: kept as it was
-            {
-                name: "AI Bootcamp",
-                tag: "ARTIFICIAL INTELLIGENCE",
-                timeOrSpecs: "LEARN // BUILD // DEPLOY",
-                details: "A hands-on learning experience introducing participants to artificial intelligence concepts, tools, and practical applications.",
-                actionText: "ENTER AI BOOTCAMP"
-            }
-        ]
+        blurb: "TechDoom Expo and Apocalypse Vision: Poster Protocol.",
+        chips: ["PROJECTS", "POSTERS", "INNOVATION"],
+        subs: pickEvents('creative', ['Inno Verse', 'Vision Edge']).map((ev) => eventToSiteSub(ev, 'FLAGSHIP'))
     },
     {
         code: "SEC-12",
@@ -221,8 +212,9 @@ export const ITEMS = [
         desc: "Each department runs its own competitions and technical challenges. Pick one to see the details.",
         id: "departmental-events",
         img: "/sphere/departmentalevents.webp",
-        threat: "17 EVENTS",
-        tip: "Seventeen events. Every department.",
+        // counted from EventData.jsx so it stays right when events are added
+        threat: `${pickEvents('Departmental').length} EVENTS`,
+        tip: `${pickEvents('Departmental').length} events. Every department.`,
         blurb: "Explore competitions organized by the different departments.",
         chips: ["TECHNICAL", "ENGINEERING", "DEPARTMENTAL"],
         subs: pickEvents('Departmental').map((ev) => eventToSiteSub(ev, 'DEPARTMENTAL'))
@@ -231,14 +223,14 @@ export const ITEMS = [
         code: "SEC-13",
         title: "Creative Events",
         subtitle: "FUN & CREATIVE EVENTS",
-        desc: "Events for everyone: a coding challenge, a campus treasure hunt, a chess tournament and the PRAGYAA Movie Night.",
+        desc: "Events for everyone: coding contests, esports, a campus treasure hunt, a chess tournament, quizzes and the Zero Hour movie night.",
         id: "creative-events",
         img: "/sphere/creativeEvent.webp",
-        threat: "4 EVENTS",
+        threat: `${pickEvents('creative').length} EVENTS`,
         tip: "Think differently. Create boldly.",
-        blurb: "HACKIT, FarOath 6.0, CheckMate and the PRAGYAA Movie Night.",
-        chips: ["CODING", "TREASURE HUNT", "CHESS"],
-        subs: pickEvents('creative', ['HackIT CodeClash', 'HackIT Patch Wars', 'FarOath6.0', 'CheckMate', 'PRAGYAA Movie Night']).map((ev) => eventToSiteSub(ev, 'CREATIVE'))
+        blurb: "CodeClash, Patch Wars, esports, The Final Snap Hunt, Chess Chaos and more.",
+        chips: ["CODING", "ESPORTS", "TREASURE HUNT"],
+        subs: pickEvents('creative', ['HackIT CodeClash', 'HackIT Patch Wars', 'PRAGYAA Movie Night']).map((ev) => eventToSiteSub(ev, 'CREATIVE'))
     },
     {
         code: "SEC-14",
@@ -285,13 +277,13 @@ export const ITEMS = [
 
 // Navigation buttons ONLY — independent of sphere cards
 const NAV_ITEMS = [
-    { code: "SEC-01", title: "Junior Scientist", badge: "SCHOOL SCIENCE EXPO",  desc: "Robo-Junior • Quantum Sparks • Gliders", cardIdx: 0 },
+    { code: "SEC-01", title: "Junior Scientist", badge: "SCHOOL SCIENCE EXPO",  desc: "Science Models • Experiments • Free Entry", cardIdx: 0 },
     { code: "SEC-02", title: "About",            badge: "ABOUT THE FESTIVAL",   desc: "40+ Yrs Legacy • SGGSIE&T Nanded",      cardIdx: 1 },
-    { code: "SEC-03", title: "Events",           badge: "COMPETITIONS",         desc: "RoboWars • 36h Hack • Drone FPV",       cardIdx: 2 },
+    { code: "SEC-03", title: "Events",           badge: "COMPETITIONS",         desc: "Departmental • Esports • Treasure Hunt",       cardIdx: 2 },
     { code: "SEC-04", title: "Team",             badge: "ORGANISING TEAM",      desc: "Convenors • Tech Leads • Operations",   cardIdx: 3 },
     { code: "SEC-05", title: "Schedule",         badge: "3-DAY SCHEDULE",       desc: "Day 1–3 Talks, Events & Finals",   cardIdx: 4 },
     { code: "SEC-06", title: "Gallery",          badge: "PHOTOS & VIDEOS",      desc: "RoboWars • Hackathon • Drones", cardIdx: 5 },
-    { code: "SEC-07", title: "eVenture",         badge: "STARTUPS",             desc: "Pitch Arena • ₹25L Seed • IPL Auction", cardIdx: 6 },
+    { code: "SEC-07", title: "eVenture",         badge: "STARTUPS",             desc: "Startup Expo • Lightning Pitch • IPL Auction", cardIdx: 6 },
     { code: "SEC-08", title: "FAQ",              badge: "HELP & GUIDELINES",    desc: "Eligibility • Stay • Rules",   cardIdx: 7 },
     { code: "SEC-09", title: "Sponsors",         badge: "OUR SPONSORS",         desc: "Title Partners • Hardware • Cloud",     cardIdx: 8 },
     { code: "SEC-10", title: "Guests",           badge: "GUEST SPEAKERS",       desc: "DRDO Experts • AI Leaders",    cardIdx: 9 }

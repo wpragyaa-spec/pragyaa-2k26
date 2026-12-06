@@ -5,7 +5,7 @@
 export const TYPED_LINES = [
   'Where young minds ignite',
   'Build. Fly. Experiment.',
-  'Robots, gliders and science models',
+  'Experiments, models and hands-on science',
   'For school students across India',
 ];
 
@@ -25,26 +25,10 @@ export const PHOTOS = [
 export const EVENTS = [
   {
     icon: 'flask',
-    tag: 'Expo',
-    name: 'Quantum Sparks Exhibition',
-    when: 'Day 01 · 10:00 – 16:00 IST',
-    where: 'Main Hangar',
-    details: 'Middle and high school students present working models in renewable energy, automation and applied physics, judged by faculty and researchers.',
-  },
-  {
-    icon: 'robot',
-    tag: 'Robotics',
-    name: 'Robo-Junior Arena',
-    when: 'Day 02 · 11:30 – 15:00 IST',
-    where: 'Sector B',
-    details: 'Obstacle navigators and line-follower robots designed and built by young engineers under 16.',
-  },
-  {
-    icon: 'plane',
-    tag: 'Avionics',
-    name: 'Aero-Glider Design Challenge',
-    when: 'Day 02 · 14:00 – 17:30 IST',
-    where: 'Air Strip',
-    details: 'Build a glider from balsa wood and composites. Flight time and stability decide the winner.',
+    tag: 'Up to Class 10',
+    name: 'Young survivors: Junior Scientist',
+    when: 'Free entry · Prize pool ₹15,000 – ₹20,000',
+    where: 'Admin First and top floor',
+    details: 'A science and innovation activity designed for school students up to Class 10. It encourages young learners to explore scientific ideas through experiments, models and hands-on activities. The event aims to build curiosity, problem-solving ability and an early interest in science, technology and innovation.',
   },
 ];

@@ -56,8 +56,6 @@ const BY_ID = {
   'Vision Edge': 'poster',
   'Inno Verse': 'bulb',
   'PRAGYAA Movie Night': 'film',
-  'FarOath6.0': 'map',
-  'CheckMate': 'chess',
 };
 
 // For events added later: guess from the title/tagline

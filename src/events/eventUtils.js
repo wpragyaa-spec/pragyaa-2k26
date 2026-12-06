@@ -124,5 +124,5 @@ export const EVENTURE_CATEGORIES = [{
   key: 'eventure',
   anchor: 'eventure-events',
   name: 'E-Venture Events',
-  events: pickEvents('creative', ['E-Venture- Startup Expo', 'E-Venture', 'E-Venture- IPL Auction']),
+  events: pickEvents('creative', ['E-Venture- Startup Expo', 'E-Venture', 'E-Venture- IPL Auction', 'E-Venture Podcast']),
 }];

@@ -1459,6 +1459,12 @@ function createSecButton(item, idx) {
             'Startup Expo': '/eventure.html#startup-expo',
             'Lightning Pitch': '/eventure.html#lightning-pitch',
             'IPL Auction': '/eventure.html#ipl-auction',
+            // event groups open their section of the Events page
+            'Departmental Events': '/events.html#departmental',
+            'Creative Events': '/events.html#creative',
+            // flagship events (TechDoom Expo, Poster Protocol) are in the creative group:
+            // open at the first one's card ("innovers" = its card id on the Events page)
+            'Flagship Events': '/events.html#innovers',
         };
         if (OWN_PAGE[item.title]) {
             window.location.href = OWN_PAGE[item.title];
@@ -1656,6 +1662,12 @@ function createSecButton(item, idx) {
         const cfg = EVENT_LEVELS[level];
         if (!cfg)
             return;
+        // Each level opens its section of the Events page (not the old popup)
+        const LEVEL_PAGE = { department: '/events.html#departmental', institute: '/events.html#creative' };
+        if (LEVEL_PAGE[level]) {
+            window.location.href = LEVEL_PAGE[level];
+            return;
+        }
         // Open the popup on the level's first section; dossier.js fills in all its events
         const idx = ITEMS.findIndex((it) => it.title === cfg.sections[0]);
         if (document.body.classList.contains('navopen'))

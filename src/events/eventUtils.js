@@ -14,18 +14,22 @@ export const EVENT_CATEGORIES = Object.entries(eventData).map(([key, cat]) => ({
 /** Trim and collapse the stray spaces the data contains ("Vision Edge ", "Maths  Club"). */
 export const clean = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
 
-export const formatINR = (n) => `₹${Number(n).toLocaleString('en-IN')}`;
+// Numbers become "₹1,500"; text such as "Free" or "₹15,000 – ₹20,000" is shown as written.
+export const formatINR = (n) => (typeof n === 'string' && Number.isNaN(Number(n))
+  ? n.trim()
+  : `₹${Number(n).toLocaleString('en-IN')}`);
 
-/** "Individual" for 1, "Team of N" otherwise; '' when the data has no team size. */
+/** Text is shown as written ("Individual or Team (up to 4 members)"); a number gives
+ *  "Individual" for 1 and "Team of N" otherwise; '' when there is no team info. */
 export function teamLabel(members) {
   if (!members) return '';
+  if (typeof members === 'string' && Number.isNaN(Number(members))) return clean(members);
   return Number(members) === 1 ? 'Individual' : `Team of ${members}`;
 }
 
 // Events that already had a one-to-one registration slug on the site keep it, so
 // anything set up in the registration backend under that slug keeps working.
 const SLUG_OVERRIDES = {
-  'HACKIT': 'hackit',
   'Vision Edge': 'vision-edge',
   'Inno Verse': 'innovers',
   'PRAGYAA Movie Night': 'pragya-movie-night',

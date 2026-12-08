@@ -469,7 +469,7 @@ const eventData = {
         entryFee: 99,
         members: 4,
         coordinators: [],
-        registerLink: "/home"
+        registerLink: "https://docs.google.com/forms/d/e/1FAIpQLSecTvhCGS_LQi6Ve6UbWtW7vktkchXH2ON4sh3jomdswLTNew/viewform"
       },
       {
         id: "E-Venture",
@@ -482,7 +482,7 @@ const eventData = {
         prizePool: "₹30,000 – ₹35,000",
         entryFee: 199,
         coordinators: [],
-        registerLink: "/home"
+        registerLink: "https://docs.google.com/forms/d/e/1FAIpQLSdQZTh6BkTzeKKF5ZiH9bpUafWRgDeAYq9pPB3FsVetnk4SyA/viewform"
       },
       {
         id: "E-Venture- IPL Auction",
@@ -496,7 +496,7 @@ const eventData = {
         entryFee: 299,
         members: "Team",
         coordinators: [],
-        registerLink: "/home"
+        registerLink: "https://docs.google.com/forms/d/e/1FAIpQLSdwDsIvzLbtEAF1omUdj9abG15dOlCc4e5pltUWCD6T3MzAQA/viewform"
       },
       {
         id: "E-Venture Podcast",

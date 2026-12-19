@@ -49,6 +49,7 @@ export default function TeamPage() {
   const [paused, setPaused] = useState(false);
   const [nameVisible, setNameVisible] = useState(true);
   const fadeTimer = useRef(0);
+  const touchX = useRef(null);
 
   const committee = teamData[committeeKey];
   const members = committee.members;
@@ -143,7 +144,16 @@ export default function TeamPage() {
 
         <section className="tc-stage" aria-label={`${committee.name}: ${total} ${total === 1 ? 'member' : 'members'}`} {...pauseProps}>
           {/* the carousel */}
-          <div className={`tc-carousel${total === 1 ? ' tc-carousel--single' : ''}`}>
+          <div
+            className={`tc-carousel${total === 1 ? ' tc-carousel--single' : ''}`}
+            onTouchStart={(e) => { touchX.current = e.touches[0].clientX; }}
+            onTouchEnd={(e) => {
+              if (touchX.current == null) return;
+              const dx = e.changedTouches[0].clientX - touchX.current;
+              touchX.current = null;
+              if (Math.abs(dx) > 40) go(current + (dx < 0 ? 1 : -1));   // swipe left = next
+            }}
+          >
             {total > 1 && (
               <button type="button" className="tc-arrow tc-arrow--up tc-mobile-only" onClick={() => go(current - 1)} aria-label="Previous member">
                 <Arrow dir="up" />
@@ -208,7 +218,12 @@ export default function TeamPage() {
               </div>
             )}
 
-            {total > 1 && <p className="tc-hint">Auto-slides every 2 s · hover to pause · ↑ ↓ to browse</p>}
+            {total > 1 && (
+              <p className="tc-hint">
+                <span className="tc-desktop-only">Auto-slides every 2 s · hover to pause · ↑ ↓ to browse</span>
+                <span className="tc-mobile-only">Auto-slides every 2 s · swipe ← → to browse</span>
+              </p>
+            )}
           </div>
         </section>
       </main>

@@ -7,9 +7,10 @@
   --tc-neon: #00ff88;
   --tc-steel: #8a99a8;
   --tc-line: rgba(196, 224, 238, 0.16);
-  --tc-card-w: clamp(240px, 26vw, 400px);
-  --tc-card-h: calc(var(--tc-card-w) * 0.56);
-  --tc-step: calc(var(--tc-card-h) * 0.52);
+  /* desktop: square (1:1) cards */
+  --tc-card-w: clamp(200px, 19vw, 300px);
+  --tc-card-h: var(--tc-card-w);
+  --tc-step: calc(var(--tc-card-h) * 0.4);
   padding-bottom: clamp(40px, 8vh, 80px);
 }
 
@@ -292,28 +293,40 @@
 /* ---------- phones / tablets: stack, arrows above and below the cards ---------- */
 @media (max-width: 900px) {
   .tc-page {
-    --tc-card-w: min(78vw, 360px);
-    --tc-step: calc(var(--tc-card-h) * 0.5);
+    /* mobile: square cards, same height as the old 16:9 cards (0.56 x old width) */
+    --tc-base-w: min(78vw, 360px);
+    --tc-card-h: calc(var(--tc-base-w) * 0.56);
+    --tc-card-w: var(--tc-card-h);
+    --tc-step: calc(var(--tc-card-w) * 0.74);   /* sideways distance between cards */
   }
   .tc-stage {
     grid-template-columns: 1fr;
   }
+  /* side-scroll: cards sit in a row, the centre one big, neighbours peeking left and right */
   .tc-carousel {
-    height: calc(var(--tc-card-h) + var(--tc-step) * 2.2 + 120px);
+    height: calc(var(--tc-card-h) * 1.08 + 44px);
+    overflow: hidden;
+    touch-action: pan-y;   /* vertical page scroll still works; horizontal swipes change member */
   }
   .tc-mobile-only { display: grid; }
   .tc-desktop-only { display: none; }
   .tc-arrow--up,
   .tc-arrow--down {
     position: absolute;
-    left: 50%;
+    top: 50%;
     z-index: 20;
-    translate: -50% 0;
+    translate: 0 -50%;
     width: 44px;
     height: 44px;
   }
-  .tc-arrow--up { top: 0; }
-  .tc-arrow--down { bottom: 0; }
+  .tc-arrow--up { left: 6px; }
+  .tc-arrow--down { right: 6px; }
+  .tc-arrow--up svg,
+  .tc-arrow--down svg { transform: rotate(-90deg); }   /* up -> left, down -> right */
+  .tc-card--up-1   { transform: translateX(calc(var(--tc-step) * -1)) scale(0.88); }
+  .tc-card--down-1 { transform: translateX(var(--tc-step)) scale(0.88); }
+  .tc-card--up-2   { transform: translateX(calc(var(--tc-step) * -1.85)) scale(0.74); }
+  .tc-card--down-2 { transform: translateX(calc(var(--tc-step) * 1.85)) scale(0.74); }
   /* only one neighbour each side fits comfortably on a phone */
   .tc-card--up-2,
   .tc-card--down-2 {
@@ -331,7 +344,7 @@
 
 /* small phones: tabs two-up, tighter stack */
 @media (max-width: 420px) {
-  .tc-page { --tc-card-w: 84vw; }
+  .tc-page { --tc-base-w: 84vw; }
   .tc-tabs { gap: 8px; }
   .tc-tab { padding: 0 12px; font-size: 10.5px; letter-spacing: .08em; }
 }

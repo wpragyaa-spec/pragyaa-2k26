@@ -2,31 +2,32 @@
   "Head of PRAGYAA": {
     "name": "Technical Secretary",
     "members": [
-      { "name": "KhushwantSingh Mahajan", "role": "Technical Secretary", "image": "/Team/KhushwantSingh_Mahajan.png" }
+      { "name": "KhushwantSingh Mahajan", "role": "Technical Secretary", "image": "/Team/KhushwantSingh_Mahajan.jpg" }
     ]
   },
   "General Co-ordinator": {
     "name": "General Co-ordinator",
     "members": [
-      { "name": "Ishita Rander", "role": "Website & Logistics", "image": "/Team/Ishita_Rander.png" },   
-      { "name": "Vaishnavi Kadam", "role": "Food & Site Management", "image": "/Team/Vaishnavi_Kadam.png" },
-      { "name": "Vaibhav Tepale", "role": "Event Affairs", "image": "/Team/Vaibhav_Tepale.png" },
-      { "name": "Jitesh Dahatonde", "role": "Permission & Documentation", "image": "/Team/Jitesh_Dahatonde .png" },
-      { "name": "Dipali Yedshikar", "role": "Hospitality and Guest Management", "image": "/Team/Dipali_Yedshikar.png" },
-      { "name": "Nabil khan Pathan", "role": "Finance and Accounting", "image": "/Team/Nabil_khan_Pathan.png" },
-      { "name": "Tejas Girhepunje", "role": "Public Relations & Outreach", "image": "/Team/Tejas_Girhepunje.png" },
-      { "name": "Vaibhav Chavan", "role": "Discipline & Support", "image": "/Team/Vaibhav_Chavan.png" },
-      { "name": "Harsh Keshkar", "role": "Sponsorship & Branding", "image": "/Team/Harsh_Keshkar.png" }
+      { "name": "Ishita Rander", "role": "Website & Logistics", "image": "/Team/Ishita_Rander.jpg" },   
+      { "name": "Vaishnavi Kadam", "role": "Food & Site Management", "image": "/Team/Vaishnavi_Kadam.jpg" },
+      { "name": "Vaibhav Tepale", "role": "Event Affairs", "image": "/Team/Vaibhav_Tepale.jpg" },
+      { "name": "Jitesh Dahatonde", "role": "Permission & Documentation", "image": "/Team/Jitesh_Dahatonde.jpg" },
+      { "name": "Arya Deshmukh", "role": "Media & Design", "image": "/Team/Arya_Deshmukh.jpg" },
+      { "name": "Dipali Yedshikar", "role": "Hospitality and Guest Management", "image": "/Team/Dipali_Yedshikar.jpg" },
+      { "name": "Nabil khan Pathan", "role": "Finance and Accounting", "image": "/Team/Nabil_khan_Pathan.jpg" },
+      { "name": "Tejas Girhepunje", "role": "Public Relations & Outreach", "image": "/Team/Tejas_Girhepunje.jpg" },
+      { "name": "Vaibhav Chavan", "role": "Discipline & Support", "image": "/Team/Vaibhav_Chavan.jpg" },
+      { "name": "Hitesh Khandekar", "role": "Sponsorship & Branding", "image": "/Team/Hitesh_Khandekar.jpg" }
     
     ]
   },
   "web": {
     "name": "Web Committee",
     "members": [
-      { "name": "Saloni Tarone", "role": "Lead Developer", "image": "/Team/Saloni_Tarone.png" },
-      { "name": "Alok Singh", "role": "Lead Developer", "image": "/Team/Alok_Singh.png" },
-      { "name": "Amit Ninawe", "role": "Co-lead Developer", "image": "/Team/Amit_Ninawe.png" },
-      { "name": "Soumya surjuse", "role": "Co-lead Developer", "image": "/Team/Soumya_surjuse.png" }
+      { "name": "Saloni Tarone", "role": "Lead Developer", "image": "/Team/Saloni_Tarone.jpg" },
+      { "name": "Alok Singh", "role": "Lead Developer", "image": "/Team/Alok_Singh.jpg" },
+      { "name": "Amit Ninawe", "role": "Co-lead Developer", "image": "/Team/Amit_Ninawe.jpg" },
+      { "name": "Soumya surjuse", "role": "Co-lead Developer", "image": "/Team/Soumya_surjuse.jpg" }
     ]
   }
 }

@@ -28,7 +28,7 @@ export default defineConfig(() => {
           events: path.resolve(import.meta.dirname, 'events.html'),
           eventure: path.resolve(import.meta.dirname, 'eventure.html'),
           schedule: path.resolve(import.meta.dirname, 'schedule.html'),
-          sponsors: path.resolve(import.meta.dirname, 'sponsors.html'),
+          //sponsors: path.resolve(import.meta.dirname, 'sponsors.html'),
           faq: path.resolve(import.meta.dirname, 'faq.html'),
           guests: path.resolve(import.meta.dirname, 'guests.html'),
           about: path.resolve(import.meta.dirname, 'about.html'),

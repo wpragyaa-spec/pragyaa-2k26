@@ -288,9 +288,11 @@ const NAV_ITEMS = [
     { code: "SEC-09", title: "Sponsors",         badge: "OUR SPONSORS",         desc: "Title Partners • Hardware • Cloud",     cardIdx: 8 },
     { code: "SEC-10", title: "Guests",           badge: "GUEST SPEAKERS",       desc: "DRDO Experts • AI Leaders",    cardIdx: 9 }
 ];
+// Sections hidden for now. Remove a title to show it again.
+const HIDDEN_SECTIONS = ['Sponsors'];
 
 export function initDoomsdayPortal() {
-          const SPHERE_IDX = ITEMS.map((_, i) => i);
+          const SPHERE_IDX = ITEMS.map((_, i) => i).filter((i) => !HIDDEN_SECTIONS.includes(ITEMS[i].title));
     const M = SPHERE_IDX.length;
     const GA = Math.PI * (3 - Math.sqrt(5));
     const cardsData = [];
@@ -693,7 +695,7 @@ function createSecButton(item, idx) {
     if (gridRowsEl) {
         gridRowsEl.innerHTML = '';
 
-        NAV_ITEMS.forEach((item) => {
+        NAV_ITEMS.filter((item) => !HIDDEN_SECTIONS.includes(item.title)).forEach((item) => {
             gridRowsEl.appendChild(
                 createSecButton(item, item.cardIdx)
             );
@@ -718,7 +720,7 @@ function createSecButton(item, idx) {
         body.className = 'rail-body';
         indices.forEach((navIndex, position) => {
             const item = NAV_ITEMS[navIndex];
-            if (!item) return;
+            if (!item || HIDDEN_SECTIONS.includes(item.title)) return;
             const el = createSecButton(item, item.cardIdx);
             el.style.setProperty('--i', String(position));
             body.appendChild(el);

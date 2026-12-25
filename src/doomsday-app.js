@@ -3060,9 +3060,7 @@ function createSecButton(item, idx) {
         }
         void resumeAudioContext(audioCtx);
     }
-    window.addEventListener('pointerdown', unlockAudioFromGesture, { once: true, passive: true });
-    window.addEventListener('keydown', unlockAudioFromGesture, { once: true });
-    window.openTeaserCountdown = function () {
+        window.openTeaserCountdown = function () {
         revealTriggered = false;
         sceneStarted = false;
         audioActivated = false;

@@ -134,7 +134,7 @@ export function initDossier() {
               tag: "HISTORY",
               timeOrSpecs: "SINCE 1981 — 46-ACRE CAMPUS",
               secSpec: "NANDED, MAHARASHTRA",
-              summary: "For over 40 years PRAGYA has brought together thousands of students from more than 40 engineering colleges every year.",
+              summary: "For over 40 years PRAGYAA has brought together thousands of students from more than 40 engineering colleges every year.",
               actionText: "READ MORE",
               blocks: [
                 {
@@ -526,7 +526,7 @@ export function initDossier() {
           codename: "PHOTOS & VIDEOS",
           threat: "PAST EDITIONS",
           statusWord: "PAST EDITIONS",
-          desc: "Photos and videos from past editions of PRAGYA.",
+          desc: "Photos and videos from past editions of PRAGYAA.",
           subs: [
             {
               name: "RoboWars Photos",

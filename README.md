@@ -1,6 +1,6 @@
-# PRAGYA 2027 — Avengers: Doomsday
+# PRAGYAA 2027 — Avengers: Doomsday
 
-Official PRAGYA 2027 technical festival transmission archive, themed after Marvel's *Avengers: Doomsday*. Features a real live multiverse timeline countdown, cinematic 3D incursion sphere, and dossier lightbox codex.
+Official PRAGYAA 2027 technical festival transmission archive, themed after Marvel's *Avengers: Doomsday*. Features a real live multiverse timeline countdown, cinematic 3D incursion sphere, and dossier lightbox codex.
 
 
 ## Run locally (JavaScript version)

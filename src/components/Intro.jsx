@@ -95,9 +95,9 @@ function Intro() {
       <div className="cine-doom-plane">
         <div className="cine-doom"><DoomMask /></div>
       </div>
-      <div className="cine-title-plane" aria-label="PRAGYA 2027">
+      <div className="cine-title-plane" aria-label="PRAGYAA 2027">
         <div className="cine-word" aria-hidden="true">
-          {'PRAGYA'.split('').map((c, i) => <span className="cine-l" key={i}>{c}</span>)}
+          {'PRAGYAA'.split('').map((c, i) => <span className="cine-l" key={i}>{c}</span>)}
         </div>
         <div className="cine-year" aria-hidden="true">2027</div>
       </div>

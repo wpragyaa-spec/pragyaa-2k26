@@ -1,7 +1,7 @@
 import { createRoot } from 'react-dom/client';
 import './doomsday.css';
 import './index.css';
-import './pragya-rails-append.css';
+import './pragyaa-rails-append.css';
 import './dossier.css';
 import './motion/motion.css';
 import './sec-beam.css';

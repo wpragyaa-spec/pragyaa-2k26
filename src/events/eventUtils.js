@@ -32,7 +32,7 @@ export function teamLabel(members) {
 const SLUG_OVERRIDES = {
   'Vision Edge': 'vision-edge',
   'Inno Verse': 'innovers',
-  'PRAGYAA Movie Night': 'pragya-movie-night',
+  'PRAGYAA Movie Night': 'pragyaa-movie-night',
   'E-Venture- IPL Auction': 'ipl-auction',
   'E-Venture- Startup Expo': 'startup-expo',
   'E-Venture': 'lightning-pitch',

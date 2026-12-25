@@ -1,4 +1,4 @@
-// Shared motion utilities for PRAGYA 2027.
+// Shared motion utilities for PRAGYAA 2027.
 // One GSAP instance, small helpers for text splitting, body-class watching,
 // pointer tracking and a scroll-progress "gate" used by the intro and hero.
 import gsap from 'gsap';

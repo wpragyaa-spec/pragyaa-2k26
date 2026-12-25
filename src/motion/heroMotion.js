@@ -1,8 +1,8 @@
 // Kinetic hero (stage 0) + Victor von Doom bio.
-// - Staggered 3D letter reveal for PRAGYA, independent 2027, progressive
+// - Staggered 3D letter reveal for PRAGYAA, independent 2027, progressive
 //   eyebrow / countdown / cue, classified-dossier bio with a 3D emblem.
 // - Mouse tilts the title in 3D (depth layer parallax) and drifts the year.
-// - Scrolling is linked to progress: PRAGYA scales towards the camera, the
+// - Scrolling is linked to progress: PRAGYAA scales towards the camera, the
 //   year and supporting text move at their own speeds, then the existing
 //   #heroScroll → goStage(1) hand-off runs into the sphere stage.
 import {
@@ -116,7 +116,7 @@ export function initHeroMotion() {
         opacity: 1 - clamp01((p - 0.45) / 0.5),
         filter: `blur(${(Math.max(0, p - 0.35) * 14 * s).toFixed(2)}px)`,
       });
-      // the year sinks and spreads while PRAGYA pushes towards the camera
+      // the year sinks and spreads while PRAGYAA pushes towards the camera
       if (planes.year) gsap.set(planes.year, {
         y: p * window.innerHeight * 0.14 * s,
         scaleX: 1 + p * 0.35 * s,

@@ -1,7 +1,7 @@
 import { memo } from 'react';
 import Countdown from './Countdown';
 
-const TITLE = 'PRAGYA'.split('');
+const TITLE = 'PRAGYAA'.split('');
 const YEAR = '2027'.split('');
 
 function Chrome() {
@@ -15,7 +15,7 @@ function Chrome() {
   </button>
 
   {/* Kinetic hero — animated by src/motion/heroMotion.js */}
-  <section className="hero hero--kinetic" id="hero" aria-label="PRAGYA 2027">
+  <section className="hero hero--kinetic" id="hero" aria-label="PRAGYAA 2027">
     <i className="hero-scan" aria-hidden="true"></i>
 
     <div className="hk-plane hk-plane--eyebrow">
@@ -32,7 +32,7 @@ function Chrome() {
 
     <div className="hk-plane hk-plane--title">
       <div className="hero-titlewrap">
-        <h1 className="hero-title hero-title--split" aria-label="PRAGYA">
+        <h1 className="hero-title hero-title--split" aria-label="PRAGYAA">
           {TITLE.map((c, i) => (
             <span className="hl" key={i} style={{ '--i': i }} aria-hidden="true">
               <span className="hl-depth">{c}</span>
@@ -62,7 +62,7 @@ function Chrome() {
   </section>
 
 
-  <div className="colophon chrome">Pragya 2027</div>
+  <div className="colophon chrome">Pragyaa 2027</div>
   <div className="stage-hint" aria-hidden="true">
     <span>Swipe up for sections</span>
     <i></i>

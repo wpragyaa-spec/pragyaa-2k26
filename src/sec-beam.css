@@ -4,7 +4,7 @@
    (src/doomsday-app.js): .sec-wrap.CCTheme > button.sec.CCButton.CCBeam
    ========================================================================== */
 
-/* Coyote Lab · Border Beam button: colours adapted to PRAGYA DOOMSDAY */
+/* Coyote Lab · Border Beam button: colours adapted to PRAGYAA DOOMSDAY */
 
 .CCTheme {
   --cc-accent: #ffffff;
@@ -63,7 +63,7 @@
 
 /* ==========================================================================
    Adapter: fit the existing section-button markup into the beam pill.
-   The older button styles (pragya-rails-append.css) use clip-path chamfers,
+   The older button styles (pragyaa-rails-append.css) use clip-path chamfers,
    metal gradients and !important; these rules switch them off for .CCButton
    and keep every text node, order and click handler untouched.
    ========================================================================== */
@@ -96,7 +96,7 @@
 
 /* The beam lives in its own <span class="sec-beam"> (added in createSecButton).
    The ::after slot stays switched off so the old arrow pseudo-element from
-   pragya-rails-append.css can't come back. */
+   pragyaa-rails-append.css can't come back. */
 .sec.CCBeam::after,
 .rail .sec.CCBeam::after,
 .rail-body .sec.CCBeam::after {
@@ -149,7 +149,7 @@ body:not(.gridview) #grid .sec.CCBeam > .sec-beam > .sec-beam-spin {
   animation-play-state: paused;
 }
 /* Same on phones for the rails, which are hidden until the menu opens
-   (body.navopen, pragya-rails-append.css). */
+   (body.navopen, pragyaa-rails-append.css). */
 @media (max-width: 900px) {
   body:not(.navopen) .rails-m .sec.CCBeam > .sec-beam > .sec-beam-spin {
     animation-play-state: paused;

@@ -46,11 +46,11 @@ export const ITEMS = [
         id: "hf_20260922_194350_5546ea3d-6336-42c7-a59f-06165c5802be",
         img: "/sphere/aboutUs.webp",
         threat: "40+ YEARS",
-        tip: "The mission behind Pragya",
+        tip: "The mission behind Pragyaa",
         blurb: "Our mission, vision and values.",
         chips: ["LEGACY", "MISSION", "ACADEMIA"],
         subs: [
-            { name: "The Festival Legacy", tag: "HISTORY", timeOrSpecs: "SINCE 1981   NANDED, MAHARASHTRA", details: "For over 40 years PRAGYA has brought together thousands of students from more than 40 engineering colleges every year.", actionText: "READ MORE" },
+            { name: "The Festival Legacy", tag: "HISTORY", timeOrSpecs: "SINCE 1981   NANDED, MAHARASHTRA", details: "For over 40 years PRAGYAA has brought together thousands of students from more than 40 engineering colleges every year.", actionText: "READ MORE" },
             { name: "This Year's Theme", tag: "THEME", timeOrSpecs: "AVENGERS: DOOMSDAY", details: "This year the festival takes its look from Avengers: Doomsday, and brings AI, robotics, coding and design together in one place.", actionText: "READ MORE" },
             { name: "Host Institute: SGGS IE&T", tag: "INSTITUTE", timeOrSpecs: "SGGS CAMPUS   46-ACRE CAMPUS", details: "Shri Guru Gobind Singhji Institute of Engineering & Technology, Nanded: a leading autonomous engineering institute known for its research and alumni.", actionText: "VISIT WEBSITE" }
         ]
@@ -111,7 +111,7 @@ export const ITEMS = [
         code: "SEC-06",
         title: "Gallery",
         subtitle: "PHOTOS & VIDEOS",
-        desc: "Photos and videos from past editions of PRAGYA.",
+        desc: "Photos and videos from past editions of PRAGYAA.",
         id: "hf_20260922_194349_04e89718-4214-4aff-bac5-490462bbfe2f",
         img: "/sphere/gallery.webp",
         threat: "PAST EDITIONS",
@@ -167,7 +167,7 @@ export const ITEMS = [
         img: "/sphere/sponsor.webp",
         threat: "PARTNERS",
         tip: "Powered by visionaries",
-        blurb: "Meet the five partners behind Pragya.",
+        blurb: "Meet the five partners behind Pragyaa.",
         chips: ["TITLE", "HARDWARE", "MEDIA"],
         subs: [
             { name: "Title Sponsors", tag: "TITLE", timeOrSpecs: "MAIN SPONSORS & CLOUD PARTNERS", details: "Tech companies that provide cloud credits, mentoring, hardware and prize money.", actionText: "BECOME A SPONSOR" },
@@ -184,7 +184,7 @@ export const ITEMS = [
         img: "/sphere/guests.webp",
         threat: "TALKS",
         tip: "Voices from beyond",
-        blurb: "Speakers and special guests of Pragya 2027.",
+        blurb: "Speakers and special guests of Pragyaa 2027.",
         chips: ["KEYNOTE", "TALK", "SESSION"],
         subs: [
             { name: "Defence Technology Expert", tag: "KEYNOTE", timeOrSpecs: "DRDO / AEROSPACE", details: "A keynote talk on drones, missile defence and secure communication.", actionText: "SET REMINDER" },
@@ -870,7 +870,7 @@ function createSecButton(item, idx) {
         }
         if (wristHudEl) {
             const whW = Math.max(240, Math.min(WRIST.w * imgW, isMobile ? vw * 0.86 : 340));
-            // size only: the countdown sits at the bottom centre of the screen (pragya-rails-append.css)
+            // size only: the countdown sits at the bottom centre of the screen (pragyaa-rails-append.css)
             wristHudEl.style.setProperty('--wh-w', `${whW.toFixed(1)}px`);
         }
     }
@@ -1001,11 +1001,11 @@ function createSecButton(item, idx) {
     // The green hero (stage 0) is shown only once: after the visitor scrolls
     // past it, it doesn't come back for the rest of the browser session.
     let heroDone = false;
-    try { heroDone = sessionStorage.getItem('pragya_hero_done') === '1'; } catch (e) { /* storage unavailable */ }
+    try { heroDone = sessionStorage.getItem('pragyaa_hero_done') === '1'; } catch (e) { /* storage unavailable */ }
     function markHeroDone() {
         if (heroDone) return;
         heroDone = true;
-        try { sessionStorage.setItem('pragya_hero_done', '1'); } catch (e) { /* storage unavailable */ }
+        try { sessionStorage.setItem('pragyaa_hero_done', '1'); } catch (e) { /* storage unavailable */ }
     }
     function minStage() {
         return heroDone ? 1 : 0;
@@ -2884,7 +2884,7 @@ function createSecButton(item, idx) {
     if ('scrollRestoration' in history)
         history.scrollRestoration = 'manual';
     window.scrollTo(0, 0);
-    const INTRO_SEEN_KEY = 'pragya_intro_seen';
+    const INTRO_SEEN_KEY = 'pragyaa_intro_seen';
     const introControlsText = document.querySelector('.intro-controls span');
     const introDefaultText = introControlsText ? introControlsText.textContent : '';
     function markIntroSeen() {

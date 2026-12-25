@@ -51,7 +51,7 @@ const SLUG_TO_NAMES = {
   'e-magic': ['E-Magic'],
   'far': ['FAR'],
   'auth-6-0': ['Auth 6.0'],
-  'pragya-movie-night': ['Pragya Movie Night'],
+  'pragyaa-movie-night': ['Pragyaa Movie Night'],
 
   // E-Venture (each section is one event; its three tabs share one slug)
   'startup-expo': ['Startup Showcase', 'Founder Connect', 'Innovation Showcase'],

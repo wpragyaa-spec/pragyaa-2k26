@@ -29,7 +29,7 @@ function Countdown({ style }) {
   }
 
   return (
-    <div className="hero-countdown" style={style} role="timer" aria-label="Countdown to PRAGYA 2027">
+    <div className="hero-countdown" style={style} role="timer" aria-label="Countdown to PRAGYAA 2027">
       {t.units.map(([label, value], i) => (
         <div className="hc-unit" key={label}>
           {i > 0 && <span className="hc-sep" aria-hidden="true">:</span>}

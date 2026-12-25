@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PRAGYA 2027 — motion layer styles (GSAP drives the values; see src/motion)
+   PRAGYAA 2027 — motion layer styles (GSAP drives the values; see src/motion)
    Uses CSS variables feeding individual `translate` / `scale` properties and
    filter-opacity so it composes with the site's existing transform-based
    animations instead of replacing them.
@@ -106,7 +106,7 @@
   35%, 100% { transform: translateX(380px); }
 }
 
-/* PRAGYA 2027 title */
+/* PRAGYAA 2027 title */
 .cine-title-plane {
   position: absolute;
   left: 50%;
@@ -321,7 +321,7 @@
   /* GSAP drives transform/opacity on scroll: keep only the reveal fade */
   transition: opacity 1.2s var(--ease) .15s;
 }
-/* pragya-rails-append.css hides the bio once the site is revealed (and with
+/* pragyaa-rails-append.css hides the bio once the site is revealed (and with
    display:none on desktop, to make room for the corner HUD frames, which only
    appear on the sphere stage). On desktop the hero stage shows the dossier
    card again; phones keep the original behaviour (hidden). */

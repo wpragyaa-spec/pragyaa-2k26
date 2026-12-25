@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PRAGYA 2027 — section buttons + side rails + HUD corners
+   PRAGYAA 2027 — section buttons + side rails + HUD corners
    PASTE THIS BLOCK AT THE VERY END of your stylesheet
    (after the last line: body.lit .wrist-hud, body.gridview .wrist-hud { ... })
    Your :root already has the --btn-* tokens, so they are not repeated here.
@@ -2121,7 +2121,7 @@ body.revealed .bio.chrome {
 
 /* ==========================================================================
    SMALL SCREENS (<= 900px): three scroll stages
-   1) PRAGYA hero over the green Avengers background
+   1) PRAGYAA hero over the green Avengers background
    2) Scroll down -> Doom hand holding the sphere
    3) Scroll down again -> section buttons panel
    Scroll-snap makes each swipe land on exactly one stage.
@@ -2176,7 +2176,7 @@ body.revealed .bio.chrome {
   }
 }
 
-/* PRAGYA hero fits narrow phones */
+/* PRAGYAA hero fits narrow phones */
 @media (max-width: 520px) {
   .hero-title { font-size: clamp(44px, 15vw, 72px); }
   .hero-year {

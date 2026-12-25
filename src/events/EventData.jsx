@@ -635,7 +635,7 @@ const eventData = {
         title: "Mathlock",
         tagline: "Crack the Code",
         description:
-          "MATHLOCK is a three-round mathematical challenge organized under PRAGYA, designed to test participants’ mathematical knowledge, logical reasoning, problemsolving skills, and speed. Participants must solve five questions in each round—Easy, Moderate, and Hard—to uncover secret numerical codes. Successfully cracking each code unlocks the next round, leading to the final challenge. The event promotes teamwork, critical thinking, accuracy, and healthy competition through an exciting, interactive mathematical experience.",
+          "MATHLOCK is a three-round mathematical challenge organized under PRAGYAA, designed to test participants’ mathematical knowledge, logical reasoning, problemsolving skills, and speed. Participants must solve five questions in each round—Easy, Moderate, and Hard—to uncover secret numerical codes. Successfully cracking each code unlocks the next round, leading to the final challenge. The event promotes teamwork, critical thinking, accuracy, and healthy competition through an exciting, interactive mathematical experience.",
         venue: "",
         icon: "Users",
         prizePool: 7000,
@@ -648,7 +648,7 @@ const eventData = {
         title: "Math-e magic",
         tagline: "Where Numbers Meet Magic",
         description:
-          "MATHEMAGIC – Where Numbers Meet Magic Step into the world of MATHEMAGIC, a three-stage mathematical contest presented under PRAGYA that puts your aptitude, reasoning, and speed to the test. The journey starts with an MCQ round to check your concepts, advances to a written answer round where your method matters as much as your result, and closes with a thrilling rapid fire showdown where quick thinking wins. Open to solo participants and teams alike, the event encourages collaboration, sharp logic, precision, and friendly competition, making mathematics a fun and engaging adventure.",
+          "MATHEMAGIC – Where Numbers Meet Magic Step into the world of MATHEMAGIC, a three-stage mathematical contest presented under PRAGYAA that puts your aptitude, reasoning, and speed to the test. The journey starts with an MCQ round to check your concepts, advances to a written answer round where your method matters as much as your result, and closes with a thrilling rapid fire showdown where quick thinking wins. Open to solo participants and teams alike, the event encourages collaboration, sharp logic, precision, and friendly competition, making mathematics a fun and engaging adventure.",
         venue: "",
         icon: "Users",
         prizePool: 7000,

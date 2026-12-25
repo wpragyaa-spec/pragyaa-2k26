@@ -94,7 +94,7 @@ export default function ScreenFrame() {
   const p = box && framePaths(box.w, box.h, g);
 
   return (
-    <div className="pragya-screen-frame" ref={ref} aria-hidden="true">
+    <div className="pragyaa-screen-frame" ref={ref} aria-hidden="true">
       {p && (
         <svg className="psf-svg" width={box.w} height={box.h} viewBox={`0 0 ${box.w} ${box.h}`} focusable="false">
           <path className="psf-line" d={p.perimeter} />
@@ -107,7 +107,7 @@ export default function ScreenFrame() {
           <path className="psf-stripes" d={p.stripes} />
         </svg>
       )}
-      <div className="psf-label psf-label-left">PRAGYA // 2027</div>
+      <div className="psf-label psf-label-left">PRAGYAA // 2027</div>
       <div className="psf-label psf-label-right">MULTIVERSE SYSTEM</div>
     </div>
   );

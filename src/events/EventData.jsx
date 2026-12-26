@@ -402,7 +402,7 @@ const eventData = {
         entryFee: 49,
         members: "Up to 3 members",
         coordinators: [],
-        faculty: "Dr. A. P. Chauhan",
+        faculty: "Dr. A. P. Chavan",
         registerLink: "/home"
       },
       {
@@ -417,7 +417,7 @@ const eventData = {
         entryFee: 149,
         members: "Team of 2 to 4 members",
         coordinators: [],
-        faculty: "Dr. A. P. Chauhan",
+        faculty: "Dr. A. P. Chavan",
         registerLink: "/home"
       },
     ],

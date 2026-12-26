@@ -25,10 +25,10 @@ export const PHOTOS = [
 export const EVENTS = [
   {
     icon: 'flask',
-    tag: 'Up to Class 10',
+    tag: 'Class 6 to 10',
     name: 'Young survivors: Junior Scientist',
-    when: 'Free entry · Prize pool ₹15,000 – ₹20,000',
+    when: 'Free entry · Prize pool ₹20,000',
     where: 'Admin First and top floor',
-    details: 'A science and innovation activity designed for school students up to Class 10. It encourages young learners to explore scientific ideas through experiments, models and hands-on activities. The event aims to build curiosity, problem-solving ability and an early interest in science, technology and innovation.',
+    details: 'A science and innovation activity designed for school students from Class 6 to 10. It encourages young learners to explore scientific ideas through experiments, models and hands-on activities. The event aims to build curiosity, problem-solving ability and an early interest in science, technology and innovation.',
   },
 ];

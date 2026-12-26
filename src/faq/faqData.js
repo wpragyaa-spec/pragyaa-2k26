@@ -28,7 +28,7 @@ export const FAQS = [
   },
   {
     question: 'What are the event dates?',
-    answer: 'The dates for PRAGYAA 2027 will be announced soon. Events will be spread across three days; the Schedule page will have the detailed timings once they are final.',
+    answer: 'PRAGYAA 2027 will be held from 29 to 31 December 2026. Events will be spread across three days; the Schedule page will have the detailed timings once they are final.',
     link: { href: '/schedule.html', label: 'Go to the Schedule page' },
   },
   {
@@ -49,5 +49,5 @@ export const FAQS = [
 // "Still have questions?" contact buttons. Leave phone empty to hide the Call button.
 export const CONTACT = {
   email: 'pragyaa@sggs.ac.in',
-  phone: '', // e.g. '+919876543210'
+  phone: '+917020942799', // e.g. '+919876543210'
 };

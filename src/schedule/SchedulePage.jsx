@@ -5,7 +5,7 @@ import { useDecryptOnView } from '../events/useDecrypt';
 // Schedule page (schedule.html), opened by the homepage's Schedule button.
 // Same shell as the Events page (src/team/team.css); the timetable itself shows
 // "Coming soon" until the dates and timings are final.
-const SCHEDULE_DATES = 'Dates will be announced soon';
+const SCHEDULE_DATES = '29–31 December 2026';
 
 export default function SchedulePage() {
   const heroRef = useRef(null);

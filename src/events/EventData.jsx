@@ -651,7 +651,7 @@ const eventData = {
         icon: "Users",
         prizePool: 7000,
         entryFee: 99,
-        members: "Up to 3 members",
+        members: "Individual or Team of 2 to 3 members",
         coordinators: [],
         registerLink: "/home"
       },
@@ -661,7 +661,7 @@ const eventData = {
         tagline: "Where Numbers Meet Magic",
         description:
           "MATHEMAGIC – Where Numbers Meet Magic Step into the world of MATHEMAGIC, a three-stage mathematical contest presented under PRAGYAA that puts your aptitude, reasoning, and speed to the test. The journey starts with an MCQ round to check your concepts, advances to a written answer round where your method matters as much as your result, and closes with a thrilling rapid fire showdown where quick thinking wins. Open to solo participants and teams alike, the event encourages collaboration, sharp logic, precision, and friendly competition, making mathematics a fun and engaging adventure.",
-        venue: "",
+        venue: "AB6",
         icon: "Users",
         prizePool: 7000,
         entryFee: 99,

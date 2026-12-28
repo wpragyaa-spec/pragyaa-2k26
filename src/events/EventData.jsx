@@ -286,7 +286,7 @@ const eventData = {
         entryFee: 99,
         members: "Up to 4 members",
         coordinators: [],
-        faculty: "Dr Atul Shinde",
+        faculty: "Dr. T. P. Bhatkar",
         registerLink: "/home"
       },
       {
@@ -301,7 +301,7 @@ const eventData = {
         entryFee: 99,
         members: 	"Up to 4 members",
         coordinators: [],
-        faculty: "Dr Atul Shinde",
+        faculty: "Dr. T. P. Bhatkar",
         registerLink: "/home"
       },
       {
@@ -316,7 +316,7 @@ const eventData = {
         entryFee: 99,
         members: "Team of 2 members",
         coordinators: [],
-        faculty: "Dr Atul Shinde",
+        faculty: "Dr. T. P. Bhatkar",
         registerLink: "/home"
       },
       {
@@ -331,7 +331,7 @@ const eventData = {
         entryFee: 49,
         members: 1,
         coordinators: [],
-        faculty: "Dr Atul Shinde",
+        faculty: "Dr. T. P. Bhatkar",
         registerLink: "/home"
       },
       {
